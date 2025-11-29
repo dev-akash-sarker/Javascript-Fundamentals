@@ -1,16 +1,10 @@
-let example = {
-    firstName: 'Akash',
-    lastName: 'Sarker',
-    address: {
-        city: 'Dhaka',
-        state: 'Dhaka'
-    },
-    age: 28,
-    cats: ["mampe"]
-
+let example1 = {
+    firstName : 'Akash'
 }
 
+// let example2 = example1;
+let example2 = Object.assign({}, example1)
 
-console.log(Object.keys(example))
-console.log(Object.values(example))
-console.log(example.hasOwnProperty('firstName'))
+example2.lastName = "Sarker"
+console.log(example1)
+console.log(example2)
