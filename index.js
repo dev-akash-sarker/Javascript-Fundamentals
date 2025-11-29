@@ -1,19 +1,17 @@
-var example = true;
-console.log(example);
-// output true
+let names = 'Akash';
 
-let exampletwo = 'Ryan';
-console.log(exampletwo);
-// output Ryan
+console.log(names);
 
-let exampleThree = 'Ryan';
-exampleThree = 'Dyan';
-console.log(exampleThree);
-// output 'Dyan
-// here it can reassaign in both let and var
+// output here there name is akash and this is string in double or single qoutes.
+let sigleQ = 'Akash';
+let DoubbleQ = "Akash";
+// here both are strings
 
-const exampleFour = 'Ryan';
-exampleFour = 'Dyan';
-console.log(exampleFour);
-// output will be an error assignment to constant variable.
-// constant mean it should be signle one and it never reassaign.
+let firstName = 'Akash';
+let lastName = 'Sarker';
+
+console.log(`${firstName} ${lastName}`.toUpperCase())
+console.log(`${firstName} ${lastName}`.toLowerCase())
+console.log(`${firstName} ${lastName} ${lastName}`.split(' '))
+console.log(firstName + lastName)
+// `` this is backticks for interpolation where we can use the variables with ${}
