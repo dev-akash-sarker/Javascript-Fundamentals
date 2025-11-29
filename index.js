@@ -1,10 +1,13 @@
-let example = [100,2,3]
-
-example.push(4,5,6,7,8);
-example.pop();
-
-example.forEach((element)=> {
-    console.log(element)
+let example1 = ['Ákash', 28, true];
+// let example2 = [...example1];
+let example2 = example1.map((element)=> {
+    return element
 })
 
-console.log(example)
+example2.push(11);
+
+console.log(example1);
+// output : 'Ákash', 28, true
+
+console.log(example2);
+// output: 'Ákash', 28, true , 11
