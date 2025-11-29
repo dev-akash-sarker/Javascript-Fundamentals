@@ -1,17 +1,28 @@
-let example1 = parseInt('Helo 33 world 22');
-let example2 = parseFloat('28 Akash 11');
-let example3 = 55.3333.toFixed(0);
-let example4 = 200.0.toFixed(2);
+let example1 = false;
+let example2 = true;
+let example3 = null;
+let example4 = undefined;
+let example5 = '';
+let example6 = NaN;
+let example7 = -5;
+let example8 = 0;
+let example9 = 1;
 
-console.log(example1)
-// this returns null but if it starts with a number it will return a initial number
-const example1s = parseInt('28 Helo 33 world 22');
-// this return 28 and exclude others
-console.log(example1s)
-console.log(example2)
-console.log(example3)
-console.log(example4)
-console.log(typeof example1)
-console.log(typeof example2)
-console.log(typeof example3)
-console.log(typeof example4)
+console.log(Boolean(example1))
+// false
+console.log(Boolean(example2))
+// true
+console.log(Boolean(example3))
+// false
+console.log(Boolean(example4))
+// false
+console.log(Boolean(example5))
+// false
+console.log(Boolean(example6))
+// false
+console.log(Boolean(example7))
+// true
+console.log(Boolean(example8))
+// false
+console.log(Boolean(example9))
+// true
