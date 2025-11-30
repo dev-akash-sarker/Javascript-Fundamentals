@@ -1,15 +1,13 @@
-let studentAnswer = 'C';
+let total = 0;
 
-switch(studentAnswer){
-    case 'A':
-        console.log('A is wrong');
-        break;
-    case 'B':
-        console.log('B is wrong')
-        break;
-    case 'C':
-        console.log('C is wrong');
-        break;
-    default:
-        console.log('Not a real answer')
+let numArray = [10,20,30,45,48,69,85]
+
+// for( let i = 0; i < 5; i++){
+//     total += i
+// }
+for( let i = 0; i < numArray.length; i++){
+    console.log(numArray[i])
+    total += numArray[i]
 }
+
+console.log(total)
